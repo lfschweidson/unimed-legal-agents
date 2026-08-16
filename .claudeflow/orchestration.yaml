@@ -1,0 +1,11 @@
+version: "1.0"
+name: "Legal Case Analysis Pipeline"
+agents:
+  - id: PROMPT-1-Analista
+    type: analyst
+  - id: PROMPT-2-Drafter
+    type: coder
+  - id: PROMPT-3-Reviewer
+    type: reviewer
+  - id: PROMPT-4-StyleReviewer
+    type: optimizer
